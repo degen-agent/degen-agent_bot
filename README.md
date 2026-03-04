@@ -66,6 +66,6 @@ in the bot DM or in any group where the bot is admin. use `/chatid` in the group
 
 ## links
 
-- bot: [@trenchagent_bot](https://t.me/degenagent_bot)
-- twitter: [@1trenchagent](https://x.com/degen_agent_)
-- site: [trackagent.tech](https://trackagent.tech)
+- bot: [@degenagent_bot](https://t.me/degenagent_bot)
+- twitter: [@degen_agent_](https://x.com/degen_agent_)
+- site: [degenagent.tech](https://trackagent.tech)
